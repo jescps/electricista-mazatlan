@@ -167,6 +167,18 @@
       .est-result .detail { color: #c9cbd2; font-size: 15px; margin: 0 0 18px; }
       .est-result .btn { width: 100%; }
 
+
+      /* Colores NOM-001-SEDE */
+      .colores-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      @media (max-width: 820px) { .colores-grid { grid-template-columns: 1fr; } }
+      .color-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+      .color-card .swatches { display: flex; gap: 8px; margin-bottom: 14px; }
+      .color-card .swatch { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--line); }
+      .color-card h3 { font-size: 22px; font-weight: 600; text-transform: uppercase; }
+      .color-card p { margin: 5px 0 0; color: var(--ink-soft); font-size: 15.5px; }
+      .colores-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+      @media (max-width: 720px) { .colores-two { grid-template-columns: 1fr; } }
+
       /* Process + photo */
       .split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
       @media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
@@ -408,6 +420,62 @@
               </a>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- COLORES NOM-001-SEDE -->
+      <section class="section" id="colores">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Código de colores <span class="hl">NOM-001-SEDE</span></h2>
+            <p>Así identificamos cada cable en tu instalación, para que el trabajo quede seguro y ordenado.</p>
+          </div>
+          <div class="colores-grid">
+            <div class="color-card">
+              <div class="swatches">
+                <span class="swatch" style="background:#111"></span>
+                <span class="swatch" style="background:#c0392b"></span>
+                <span class="swatch" style="background:#1f5fa8"></span>
+              </div>
+              <h3>Fase (vivo)</h3>
+              <p>Negro, rojo y azul. Transporta la tensión: el rojo es la segunda fase en 220 V y el azul se usa en trifásico. Nunca blanco, gris ni verde.</p>
+            </div>
+            <div class="color-card">
+              <div class="swatches">
+                <span class="swatch" style="background:#f5f5f5"></span>
+                <span class="swatch" style="background:#9aa0a6"></span>
+              </div>
+              <h3>Neutro</h3>
+              <p>Blanco o gris. Es el retorno de la corriente y solo se usa para neutro.</p>
+            </div>
+            <div class="color-card">
+              <div class="swatches">
+                <span class="swatch" style="background:#2e7d32"></span>
+                <span class="swatch" style="background:linear-gradient(135deg,#2e7d32 50%,#f2c230 50%)"></span>
+              </div>
+              <h3>Tierra física</h3>
+              <p>Verde o verde con franja amarilla. Exclusivo para la tierra de protección.</p>
+            </div>
+          </div>
+          <div class="colores-two">
+            <table class="ptable">
+              <thead><tr><th colspan="2">En un contacto</th></tr></thead>
+              <tbody>
+                <tr><td>Fase (terminal de latón)</td><td class="price">Negro</td></tr>
+                <tr><td>Neutro (terminal plateada)</td><td class="price">Blanco</td></tr>
+                <tr><td>Tierra</td><td class="price">Verde</td></tr>
+              </tbody>
+            </table>
+            <table class="ptable">
+              <thead><tr><th colspan="2">En una lámpara</th></tr></thead>
+              <tbody>
+                <tr><td>El apagador corta la fase</td><td class="price">Negro</td></tr>
+                <tr><td>Directo a la lámpara</td><td class="price">Blanco</td></tr>
+                <tr><td>Partes metálicas</td><td class="price">Verde</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="price-note">En instalaciones antiguas el color puede no corresponder, por eso siempre confirmamos con instrumento antes de tocar. No usamos verde para otra cosa ni blanco o gris para fase.</p>
         </div>
       </section>
 
